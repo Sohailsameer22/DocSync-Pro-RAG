@@ -1,0 +1,3 @@
+SnapStack uses Next.js and Supabase for its technology stack. The backend is powered by FastAPI.
+
+Mohammed Sohail is studying AI engineering and plans to relocate to Australia for his software career.
